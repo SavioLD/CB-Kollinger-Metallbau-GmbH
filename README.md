@@ -19,7 +19,7 @@ Bewerbungsformular → FAQ → Footer, dazu der Sticky-CTA auf dem Handy.
 
 - `index.html` – die komplette Seite (self-contained, kein Build-Schritt)
 - `bilder/kollinger-logo.png` – Original-Logo, unverändert von kollinger.de übernommen
-- `bilder/` – hier das Bildmaterial ablegen (siehe `bilder/HIER-BILDER-ABLEGEN.txt`)
+- `bilder/` – Fotos für Hero, Stellen-Karten und Benefit-Bereich (alle von kollinger.de, siehe „Bildmaterial“)
 - `favicon.ico` – Favicon von kollinger.de
 - `creatives/` – Meta-Ads-Creatives, Facebook-Profil- und Titelbild (siehe unten)
 - `.nojekyll` – GitHub Pages liefert die Dateien 1:1 aus
@@ -312,10 +312,29 @@ in ihrem eigenen Feld raus, kein `name`/`fullname`.
 
 ## Bildmaterial
 
-- `bilder/kollinger-logo.png` – Original-Logo (378 × 189 px, von kollinger.de)
-- `bilder/hero.jpg` – wird **automatisch** als Hero-Foto geladen, sobald die
-  Datei im Repo liegt. Bis dahin zeigt der Hero den CI-Verlauf mit
-  technischem Raster.
+Alle Fotos stammen von kollinger.de, wurden nur verkleinert/beschnitten und
+für schnelles Laden komprimiert.
+
+| Datei | Wo auf der Seite | Motiv |
+|---|---|---|
+| `kollinger-logo.png` | Topbar, Hero-Plakette, Footer | Original-Logo (378 × 189 px), unverändert |
+| `hero-allgemein.jpg` | Hero ohne Deeplink | Team vor der Halle |
+| `hero-betriebsschlosser.jpg` | Hero bei `?stelle=betriebsschlosser` | Biegezentrum |
+| `hero-industrielackierer.jpg` | Hero bei `?stelle=industrielackierer` | Pulverbeschichtung (horizontal gespiegelt, damit der Mitarbeiter rechts neben dem Text steht) |
+| `stelle-betriebsschlosser.jpg` | Kopfbild der Stellen-Karte Betriebsschlosser | Schweißen in der Werkstatt |
+| `stelle-industrielackierer.jpg` | Kopfbild der Stellen-Karte Industrielackierer | Pulverbeschichtung |
+| `standort-luftbild.jpg` | Benefit-Bereich „Warum CB Kollinger“ | Luftbild Standort Hawangen |
+| `standort-halle.jpg` | Benefit-Bereich „Warum CB Kollinger“ | Blick in die Halle |
+
+Das Hero-Foto wechselt wie bei der ALWA-Referenz mit dem Deeplink
+(`HERO_IMG` im Skript am Seitenende). Lädt ein Foto nicht, bleibt der
+CI-Verlauf stehen. Links liegt ein dunkler Verlauf über dem Foto, damit der
+Text lesbar bleibt; auf dem Handy wird das Foto vollflächig abgedunkelt.
+`hero-allgemein.jpg` ist zugleich das Vorschaubild beim Teilen (`og:image`).
+
+**Foto tauschen:** neue Datei unter demselben Namen in `bilder/` ablegen
+(Querformat, Motiv rechts). Bildausschnitt bei Bedarf über `pos` in
+`HERO_IMG` bzw. `object-position` an den `<img>`-Tags anpassen.
 
 ## Meta-Creatives
 
