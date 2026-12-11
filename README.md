@@ -319,11 +319,20 @@ in ihrem eigenen Feld raus, kein `name`/`fullname`.
 
 ## Meta-Creatives
 
-Stil angelehnt an den Fachkräftekompass: dunkles Navy, zweifarbige Headline
-(weiß + helles CI-Blau), Pill-Badge mit Punkt, Foto-Karte mit schwebenden
-Chips, Häkchen-Reihe, CTA-Button. In der CB-Kollinger-CI: Navy `#002b53`,
-Akzent `#219bd8`, Blau-Grau-Verlauf, Schrift Source Sans 3 (wie die Seite).
-Fotos von kollinger.de, Logo im Original auf weißer Plakette.
+**Absender ist der Fachkräftekompass, nicht die Firma.** Auf den Creatives,
+dem Profil- und dem Titelbild steht weder „CB Kollinger“ noch das
+Firmenlogo noch „Hawangen“. Ortsangabe nur „Raum Memmingen“. Die Fotos
+stammen aus dem Betrieb (kollinger.de); auf dem Teamfoto sind die
+„KOLLINGER“-Schriftzüge auf den Polos entfernt
+(`_vorlage/img/team-ohne-schriftzug.jpg`). Luftbild und Gebäudeansichten
+sind bewusst nicht verwendet.
+
+Design 1:1 vom Fachkräftekompass (`der-fachkraefte-kompass.com`):
+Nacht-Blau `#0F1B2D`, Hellblau `#7FA2F0`, Blau `#2B59C3`, Schrift Plus
+Jakarta Sans, Pill-Badge, Kreisbahnen, Foto-Karte mit Rahmenversatz,
+Chip „Neuer Treffer“, weiße Info-Karte, hellblauer Button. Wortlogo und
+Bildzeichen unverändert von der Kompass-Seite (weiße Fassung wie im
+dunklen Kopf der Seite).
 
 Je Stelle **3 Varianten × 4 Formate** (PNG, exakte Pixelmaße):
 
@@ -336,33 +345,29 @@ Je Stelle **3 Varianten × 4 Formate** (PNG, exakte Pixelmaße):
 
 | Variante | Betriebsschlosser | Industrielackierer / Pulverbeschichter |
 |---|---|---|
-| v1 | „Deine Werkstatt. Dein Plan.“ – Selbstständigkeit, eigene Werkstatt | „Pulverbeschichten. Ohne Nachtschicht.“ – feste Früh-/Spätschicht |
-| v2 | „Rufbereitschaft am Wochenende? Gibt’s bei uns nicht.“ – Freizeit | „Kein Einzelkämpfer-Job. Ein echtes Team.“ – Team an der Anlage |
-| v3 | „Seit 54 Jahren verlässlich. Arbeit ist immer da.“ – Sicherheit | „Frühstück im Werk. Sicherheit inklusive.“ – Benefits + Sicherheit |
+| v1 | „Deine Werkstatt. Dein Plan.“ – Selbstständigkeit | „Pulverbeschichten. Ohne Nachtschicht.“ – feste Früh-/Spätschicht |
+| v2 | „Rufbereitschaft am Wochenende? Hier nicht.“ – Freizeit | „Kein Einzelkämpfer-Job. Ein echtes Team.“ – Team an der Anlage |
+| v3 | „Seit 54 Jahren verlässlich. Arbeit ist immer da.“ – Sicherheit | „Nur 1× Kurzarbeit in 54 Jahren.“ – Sicherheit |
 
-Benefits je Stelle nur aus der jeweiligen Anzeige bzw. dem Onboarding:
-Weihnachts-/Urlaubsgeld und Altersvorsorge nur beim Betriebsschlosser.
+Benefits je Stelle nur aus Anzeige bzw. Onboarding: Weihnachts-/Urlaubsgeld
+und Altersvorsorge nur beim Betriebsschlosser. Die Kantine ist bewusst
+**nicht** auf den Creatives und nicht in den Anzeigentexten.
 
-Facebook:
+Facebook (Seite des Fachkräftekompass):
 
-- `creatives/facebook/facebook-profilbild-1080x1080.png` – Logo zentriert
-  auf weißer Kreisfläche, mit Rand, für den runden Zuschnitt
-- `creatives/facebook/facebook-titelbild-1640x856.png` – Inhalt komplett in
-  der Safe-Zone 1092 × 616 (mittig), unten rechts frei
+- `creatives/facebook/facebook-profilbild-1080x1080.png` – Kompass-Bildzeichen
+  zentriert, mit Rand, für den runden Zuschnitt
+- `creatives/facebook/facebook-titelbild-1640x856.png` – Claim der
+  Kompass-Seite, Inhalt komplett in der Safe-Zone 1092 × 616 (mittig),
+  unten rechts frei
 
 Übersichten: `creatives/uebersicht-betriebsschlosser.jpg`,
 `creatives/uebersicht-industrielackierer.jpg`.
 
-**Logo:** Original-Vektorlogo aus der offiziellen Stellenanzeige (PDF),
-hochaufgelöst gerendert (2377 × 1191 px), nicht nachgebaut, nicht eingefärbt,
-Seitenverhältnis unverändert. Das Web-Logo (378 × 189 px) wäre für 1080 px zu
-klein. Durch die CMYK-Umrechnung im PDF wirken die Logofarben minimal anders
-als das Web-Logo.
-
-**Neu rendern:** `creatives/_vorlage/` enthält Vorlage, Fotos, Logo und
-Schrift. `node gen.js` (Creatives) bzw. `node brand.js` (Facebook) mit
-Playwright; Texte stehen in `gen.js`. Die Ausgabe landet in
-`_vorlage/out/` und muss danach wie oben benannt einsortiert werden.
+**Neu rendern:** `creatives/_vorlage/` enthält Vorlage, Fotos, Logos und
+Schrift. `node genfk.js` (Creatives) bzw. `node brandfk.js` (Facebook) mit
+Playwright; Texte stehen in `genfk.js`. Die Ausgabe landet in
+`_vorlage/out-fk/` und muss danach wie oben benannt einsortiert werden.
 
 ## Noch zu prüfen
 
