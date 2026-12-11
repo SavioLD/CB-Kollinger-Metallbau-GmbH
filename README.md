@@ -1,13 +1,18 @@
 # CB Kollinger Metallbau – Karriereseite
 
 Recruiting-Landingpage der **CB Kollinger Metallbau GmbH**, Hawangen (87749).
-Ausgeschriebene Stelle: **Betriebsschlosser (m/w/d)** – und ausschließlich diese.
-Keine weiteren Positionen, keine Initiativbewerbung, keine Verlinkung auf andere
-Vakanzen (auch der Footer verlinkt bewusst nur auf `kollinger.de`, nicht auf die
-Karriereseite der Website mit den übrigen Stellen).
+Ausgeschrieben sind genau **zwei Stellen** – und ausschließlich diese:
+
+- **Betriebsschlosser (m/w/d)**
+- **Industrielackierer / Pulverbeschichter (m/w/d)**
+
+Keine weiteren Positionen, keine Initiativbewerbung, kein „Sonstiges“, keine
+Verlinkung auf andere Vakanzen (auch der Footer verlinkt bewusst nur auf
+`kollinger.de`, nicht auf die Karriereseite der Website mit den übrigen
+Stellen).
 
 Aufbau 1:1 wie die Referenz `saviold.github.io/alwa-gmbh/`:
-Topbar → Hero → Trust-Band → Stelle → Benefits → Ablauf → Mid-CTA →
+Topbar → Hero → Trust-Band → Stellen → Benefits → Ablauf → Mid-CTA →
 Bewerbungsformular → FAQ → Footer, dazu der Sticky-CTA auf dem Handy.
 
 ## Inhalt
@@ -18,11 +23,23 @@ Bewerbungsformular → FAQ → Footer, dazu der Sticky-CTA auf dem Handy.
 - `favicon.ico` – Favicon von kollinger.de
 - `.nojekyll` – GitHub Pages liefert die Dateien 1:1 aus
 
-## Live schalten (GitHub Pages)
+## Live
 
-1. Repo → **Settings → Pages** → Source: **Deploy from a branch**, Branch: `main` / `/ (root)`
-2. Nach ein paar Minuten erreichbar unter
-   `https://saviold.github.io/CB-Kollinger-Metallbau-GmbH/`
+`https://saviold.github.io/CB-Kollinger-Metallbau-GmbH/` (GitHub Pages, Branch `main`)
+
+**Deeplinks für die Anzeigen** – Hero wird auf die Stelle getextet, die
+Stellenauswahl im Formular entfällt (ein Schritt weniger):
+
+```
+https://saviold.github.io/CB-Kollinger-Metallbau-GmbH/?stelle=betriebsschlosser
+https://saviold.github.io/CB-Kollinger-Metallbau-GmbH/?stelle=industrielackierer
+```
+
+UTM-Parameter können einfach angehängt werden (`&utm_source=…`). Als
+Kurzformen gehen auch `?stelle=schlosser` bzw. `?stelle=lackierer` oder
+`?stelle=pulverbeschichter`. Ohne Parameter fragt das Formular zuerst,
+für welche der beiden Stellen man sich bewirbt. Der Button „Jetzt als …
+bewerben“ in einer Stellenkarte setzt die Stelle ebenfalls fest.
 
 ## CI
 
@@ -52,19 +69,30 @@ Farben und Schriften stecken **ausschließlich** im `:root`-Block oben in
 
 ## Inhalte – Quellen
 
-- Aufgaben, Muss-/Soll-Kriterien, Rahmenbedingungen: Recruiting-Briefing
-  vom 08.12.2026 (Kandidatenprofil Betriebsschlosser)
-- Benefits: offizielle Stellenanzeige Betriebsschlosser auf kollinger.de
-  (Attraktive Vergütung, unbefristet, Weihnachts- und Urlaubsgeld, JobRad,
-  betriebliche Altersvorsorge, CB-Gruppe) + Briefing (30 Tage Urlaub,
-  39,5 Std./Woche)
+- **Betriebsschlosser:** Recruiting-Briefing vom 08.12.2026 (Aufgaben,
+  Muss-/Soll-Kriterien, Rahmenbedingungen) und offizielle Stellenanzeige auf
+  kollinger.de (Benefits: attraktive Vergütung, Weihnachts- und Urlaubsgeld,
+  JobRad, betriebliche Altersvorsorge, CB-Gruppe).
+- **Industrielackierer / Pulverbeschichter:** Recruiting-Briefing vom
+  08.12.2026 und offizielle Stellenanzeige auf kollinger.de (Benefits:
+  unbefristet, 30 Tage Urlaub, JobRad, Kantine mit wechselnden Gerichten
+  inkl. Frühstücksangebot, flache Hierarchien, hohe Eigenverantwortung).
 - Firmendaten, Adresse, Telefon, `personal@kollinger.de`, Impressum,
   Datenschutz: kollinger.de
 
+Im Benefit-Bereich stehen nur Punkte, die für **beide** Stellen belegt sind
+bzw. für den ganzen Standort gelten (unbefristet, 30 Tage Urlaub, JobRad,
+Kantine, Eigenverantwortung, moderne Technik). Weihnachts-/Urlaubsgeld und
+Altersvorsorge stehen nur in der Anzeige für Betriebsschlosser und deshalb
+nur als Tags in dieser Stellenkarte (siehe „Noch zu prüfen“).
+
 ## Vorfilterung (Screening)
 
-Fünf Fragen, **eine pro Schritt**, danach die Kontaktdaten (6 Schritte).
-Eine Stellenauswahl gibt es nicht, weil es nur die eine Stelle gibt.
+Ablauf: **Stellenauswahl** (entfällt bei Deeplink/Kartenklick) → **fünf
+Fragen der gewählten Stelle**, eine pro Schritt → Kontaktdaten. Also 7
+Schritte, mit Deeplink 6. Jede Stelle hat ihren eigenen Fragensatz.
+
+### Betriebsschlosser (m/w/d)
 
 | # | Frage | Kategorie | Erfüllt bei |
 |---|-------|-----------|-------------|
@@ -74,40 +102,77 @@ Eine Stellenauswahl gibt es nicht, weil es nur die eine Stelle gibt.
 | 4 | Deutschkenntnisse | **Pflicht** | Muttersprache oder verhandlungssicher (C1–C2) |
 | 5 | Hydraulik, Pneumatik, Elektrotechnik | optional | Kenntnisse in mindestens einem Bereich |
 
-**Logik**
+### Industrielackierer / Pulverbeschichter (m/w/d)
+
+| # | Frage | Kategorie | Erfüllt bei |
+|---|-------|-----------|-------------|
+| 1 | Ausbildung | **Pflicht** | Ausbildung als Lackierer bzw. in der Beschichtungstechnik **und** mind. 2 Jahre Berufserfahrung |
+| 2 | Erfahrung in der Beschichtung | **Pflicht** | Industriell an Metallbauteilen inkl. eigener Qualitätsprüfung – **oder** Lackiererfahrung aus Handwerk/Fahrzeug (im Wert als „Übertragbarkeit prüfen“ markiert) |
+| 3 | Früh- und Spätschicht | **Pflicht** | Dauerhaft beide Schichten, Arbeitsplatz zu beiden Zeiten zuverlässig erreichbar |
+| 4 | Deutschkenntnisse | **Pflicht** | Mindestens B2 (Muttersprache, C1–C2 oder B2) |
+| 5 | Pulverbeschichtung | optional | Erfahrung von Hand oder an Automatikanlagen |
+
+Zu Frage 2: Das Briefing sagt ausdrücklich, dass handwerkliche
+Lackiererfahrung nicht automatisch ausscheidet, sondern auf Übertragbarkeit
+geprüft wird. Deshalb kommt Antwort B weiter; der übertragene Wert lautet
+„Lackiererfahrung vor allem im Handwerk oder an Fahrzeugen (Übertragbarkeit
+auf industrielle Metallbeschichtung prüfen)“, damit das im Kompass sofort
+auffällt.
+
+### Logik
 
 - **Pflichtfrage nicht erfüllt** → Bewerbung endet sofort. Freundlicher
   Abschlusshinweis, keine weiteren Schritte, **nichts wird an den Kompass
-  gesendet**. Es werden bewusst keine anderen Stellen angeboten.
+  gesendet**. Es wird bewusst **nicht** die andere Stelle angeboten.
 - **Optionale Frage nicht erfüllt** → Bewerber kommt normal weiter, die
   Antwort wird übertragen und im Feld `nicht_erfuellt` markiert.
 
-Konfiguration im `<script>` am Seitenende:
+Konfiguration im `<script>` am Seitenende (`JOBS`):
 
 ```js
-var QUESTIONS = [
-  { field:"ausbildung", label:"Ausbildung + 3 Jahre Erfahrung", pflicht:true },
-  …
-];
+var JOBS = {
+  betriebsschlosser: {
+    title: "Betriebsschlosser (m/w/d)",
+    webhook: "https://recruiting.laendle-digital.com/api/eingang/ek_w11N…",
+    questions: [
+      { field:"ausbildung", label:"Ausbildung + 3 Jahre Erfahrung", pflicht:true },
+      …
+    ]
+  },
+  industrielackierer: { … }
+};
 ```
 
 Eine Frage auf optional stellen: `pflicht:false`. Welche Antwort als
-„erfüllt“ gilt, steht direkt am Radio-Input als `data-ok="1"`.
+„erfüllt“ gilt, steht direkt am Radio-Input als `data-ok="1"`. Die
+Frage-Schritte im HTML tragen `data-job="betriebsschlosser"` bzw.
+`data-job="industrielackierer"`.
 
-Im Browser geprüft – jede einzelne Antwortoption:
+Im Browser geprüft – jede einzelne Antwortoption (Kompass dabei abgefangen,
+es wurde nichts gesendet):
 
-| Frage | A | B | C | D |
-|-------|---|---|---|---|
+| Betriebsschlosser | A | B | C | D |
+|-------------------|---|---|---|---|
 | Ausbildung | weiter | K.-o. | K.-o. | – |
 | Instandhaltung | weiter | K.-o. | K.-o. | – |
 | Gebäude & Haustechnik | weiter | K.-o. | – | – |
 | Deutsch | weiter | weiter | K.-o. | K.-o. |
 | Hydraulik/Pneumatik/Elektrik | weiter | weiter | weiter + markiert | – |
 
+| Industrielackierer / Pulverbeschichter | A | B | C | D |
+|----------------------------------------|---|---|---|---|
+| Ausbildung | weiter | K.-o. | K.-o. | – |
+| Beschichtung | weiter | weiter (markiert im Wert) | K.-o. | – |
+| Früh-/Spätschicht | weiter | K.-o. | K.-o. | – |
+| Deutsch | weiter | weiter | weiter | K.-o. |
+| Pulverbeschichtung | weiter | weiter | weiter + markiert | – |
+
 **Nur berufsbezogene Kriterien (AGG):** keine Fragen zu Alter, Herkunft,
-Gesundheit, Religion oder Familienstand. Deutsch C1 ist im Briefing
-tätigkeitsbezogen begründet (Telefonate mit Herstellern, technische
-Unterlagen, Dokumentation).
+Gesundheit, Religion oder Familienstand. Die im Briefing genannte
+„tätigkeitsbezogene körperliche Eignung“ wird bewusst **nicht** abgefragt
+(Gesundheitsfrage); die Stellenkarte beschreibt nur sachlich, dass die
+Arbeit an Förderband und Kabine körperlich ist. Die Deutsch-Niveaus (C1 bzw.
+B2) sind im Briefing tätigkeitsbezogen begründet.
 
 **Kein Lebenslauf-Upload, keine Dateianhänge** – bewusst nicht vorgesehen.
 
@@ -117,48 +182,55 @@ Beim Schrittwechsel passiert ausschließlich ein Klassenwechsel. Es gibt
 **kein** `window.scrollTo`, **kein** `scrollIntoView`, **kein** `focus()`,
 keinen Reload und keinen Hash-Sprung. Der Formularcontainer hat eine feste
 Mindesthöhe (`--form-min` 530 px Desktop / `--form-min-mobile` 430 px), die
-auch in der Mobile-Query gesetzt bleibt – alle Schritte inklusive
-Bestätigung und K.-o.-Hinweis sind exakt gleich hoch, der Weiter-Button
-steht immer an derselben Stelle.
+auch in der Mobile-Query gesetzt bleibt – alle Schritte beider Stellen
+inklusive Stellenauswahl, Bestätigung und K.-o.-Hinweis sind exakt gleich
+hoch, der Weiter-Button steht immer an derselben Stelle.
+
+Natürliche Höhe des höchsten Schritts (ohne Mindesthöhe gemessen): mobil
+max. 424 px (≤ 430), Desktop 529 px (≤ 530).
 
 Nachgemessen im Browser (Chromium, Touch-Emulation, Taps per Koordinate –
-also ohne dass das Testwerkzeug selbst scrollt), von Frage 1 bis zur
-Bestätigung inkl. Zurück/Weiter:
+also ohne dass das Testwerkzeug selbst scrollt). Geprüft wurden beide
+Stellen über die Stellenauswahl, beide per Deeplink, der Weg über den
+Kartenbutton, ein Stellenwechsel mittendrin sowie Zurück/Weiter bis zur
+Bestätigung:
 
 | Viewport | scrollY | Karten-Position | Formularhöhe | Weiter-Button | Karte + Topbar |
 |----------|---------|-----------------|--------------|---------------|----------------|
-| 320 × 568 (iPhone SE 1) | konstant | konstant | 430 px | fix | 554 px ≤ 568 |
-| 360 × 640 (Android) | konstant | konstant | 430 px | fix | 553 px |
-| 375 × 667 (iPhone SE 3) | konstant | konstant | 430 px | fix | 553 px |
-| 390 × 664 (iPhone 13) | konstant | konstant | 430 px | fix | 554 px |
-| 412 × 839 (Pixel 7) | konstant | konstant | 430 px | fix | 553 px |
-| 1440 × 900 (Desktop) | konstant | konstant | 530 px | fix | 664 px |
+| 320 × 568 (iPhone SE 1) | konstant | konstant | 430 px | fix | passt |
+| 360 × 640 (Android) | konstant | konstant | 430 px | fix | passt |
+| 375 × 667 (iPhone SE 3) | konstant | konstant | 430 px | fix | passt |
+| 390 × 664 (iPhone 13) | konstant | konstant | 430 px | fix | passt |
+| 412 × 839 (Pixel 7) | konstant | konstant | 430 px | fix | passt |
+| 1440 × 900 (Desktop) | konstant | konstant | 530 px | fix | passt |
 
 Jeder Schritt passt damit auch auf dem kleinsten iPhone vollständig ins Bild.
 Auf dem Handy stehen im Kontakt-Schritt die Feldbezeichnungen als
-Platzhalter im Feld (für Screenreader bleiben die Labels erhalten) – das
-spart rund 80 px.
+Platzhalter im Feld (für Screenreader bleiben die Labels erhalten).
 
 ## Ländle Kompass
 
-Bewerbungen gehen in den Ländle Kompass (Anrufliste):
+Jede Stelle hat im Kompass ihre eigene Kachel und damit ihren eigenen Eingang:
 
-```
-https://recruiting.laendle-digital.com/api/eingang/ek_w11NSmCO25hZ8tN6xYDAWunA61UtJK2F
-```
+| Stelle | Eingang |
+|--------|---------|
+| Betriebsschlosser (m/w/d) | `https://recruiting.laendle-digital.com/api/eingang/ek_w11NSmCO25hZ8tN6xYDAWunA61UtJK2F` |
+| Industrielackierer / Pulverbeschichter (m/w/d) | `https://recruiting.laendle-digital.com/api/eingang/ek_WsJUNo8f8tWHbELKoeYncCsq1v8kfGae` |
 
-Gesendet wird **nur** bei vollständiger, qualifizierter Bewerbung.
-K.-o.-Abbrüche verlassen die Seite nie.
+Gesendet wird **nur** bei vollständiger, qualifizierter Bewerbung – genau
+**ein** Request an den Eingang der gewählten Stelle. K.-o.-Abbrüche
+verlassen die Seite nie.
 
-**Feldnamen vorab geprüft:** Der Eingang erkennt `vorname`, `nachname`,
-`telefon` und `email` als Standardfelder (über seine Validierungsmeldungen
-ermittelt). Er akzeptiert zusätzlich Aliase wie `name`, `firstName`,
-`phone` oder `telefonnummer` – deshalb gehen ausschließlich die vier
-Einzelfelder raus, **kein** kombiniertes `name`/`fullname`/
-`vollstaendiger_name`. So kann der Name nicht doppelt erscheinen. Alles
-Weitere landet als Zusatzfeld.
+**Feldnamen vorab geprüft** (an beiden Eingängen, über die
+Validierungsmeldungen, ohne Eintrag): Der Kompass erkennt `vorname`,
+`nachname`, `telefon` und `email` als Standardfelder. Er akzeptiert
+zusätzlich Aliase wie `name`, `firstName`, `phone` oder `telefonnummer` –
+deshalb gehen ausschließlich die vier Einzelfelder raus, **kein**
+kombiniertes `name`/`fullname`/`vollstaendiger_name`. So kann der Name
+nicht doppelt erscheinen. Die Stelle ergibt sich aus dem Eingang und wird
+**nicht** zusätzlich als Feld geschickt. Alles Weitere landet als Zusatzfeld.
 
-Payload – jedes Feld genau einmal:
+Payload Betriebsschlosser – jedes Feld genau einmal:
 
 ```json
 {
@@ -166,7 +238,6 @@ Payload – jedes Feld genau einmal:
   "nachname": "Mustermann",
   "telefon": "0151 23456789",
   "email": "max.mustermann@beispiel.de",
-  "stelle": "Betriebsschlosser (m/w/d)",
   "ausbildung": "Abgeschlossene technische Ausbildung und mindestens 3 Jahre Berufserfahrung",
   "instandhaltung": "Viel Erfahrung – Fehler finde und behebe ich selbstständig",
   "gebaeude_haustechnik": "Ja, die Betreuung von Gebäuden und Haustechnik gehört für mich dazu",
@@ -180,20 +251,49 @@ Payload – jedes Feld genau einmal:
 }
 ```
 
+Payload Industrielackierer / Pulverbeschichter:
+
+```json
+{
+  "vorname": "Max",
+  "nachname": "Mustermann",
+  "telefon": "0151 23456789",
+  "email": "max.mustermann@beispiel.de",
+  "ausbildung": "Abgeschlossene Ausbildung als Lackierer bzw. in der Beschichtungstechnik und mindestens 2 Jahre Berufserfahrung",
+  "beschichtung_metall": "Ja, industrielle Beschichtung von Metallbauteilen inkl. eigener Qualitätsprüfung",
+  "schichtbereitschaft": "Ja, dauerhaft Früh- und Spätschicht – Arbeitsplatz zu beiden Schichtzeiten zuverlässig erreichbar",
+  "deutschkenntnisse": "Gut (B2)",
+  "pulverbeschichtung": "Nein, bisher keine Erfahrung mit Pulverbeschichtung",
+  "nicht_erfuellt": "Erfahrung Pulverbeschichtung (optional, nicht erfüllt)",
+  "datum": "11.12.2026",
+  "datenschutz": "Ja (Einwilligung mit Absenden, Art. 6 Abs. 1 lit. a DSGVO)",
+  "quelle": "Karriereseite CB Kollinger",
+  "seite": "https://…"
+}
+```
+
 `nicht_erfuellt` ist `"–"`, wenn alle Antworten passen. `seite` enthält
-die vollständige URL inkl. UTM-/fbclid-Parametern aus der Anzeige.
+die vollständige URL inkl. `?stelle=`, UTM- und fbclid-Parametern aus der
+Anzeige.
 
-**Fehlerbehandlung:** CORS ist am Eingang offen (`*`). Lehnt der Kompass
-eine Eingabe ab (HTTP 400, z. B. ungültige Telefonnummer), zeigt das
-Formular seine Meldung an und der Bewerber kann korrigieren. Nur bei einem
-Netzwerk-/CORS-Fehler wird einmal als einfacher Request nachgesendet
-(`no-cors`, `text/plain` – der Eingang liest den JSON-Body auch so).
+**Fehlerbehandlung:** CORS ist an beiden Eingängen offen (`*`). Lehnt der
+Kompass eine Eingabe ab (HTTP 400, z. B. ungültige Telefonnummer), zeigt
+das Formular seine Meldung an und der Bewerber kann korrigieren. Bei einem
+Netzwerkfehler erscheint ein Hinweis mit `personal@kollinger.de`. Es wird
+**nicht** automatisch nachgesendet – ging der Request durch und nur die
+Antwort verloren, gäbe es sonst einen doppelten Lead.
 
-**Testeintrag (11.12.2026):** Eine Bewerbung über die echte Seite
-abgeschickt – Name „Test“ / „Karriereseite – bitte löschen“, Telefon
-`0151 00000000`, E-Mail `test@example.com`. Der Kompass hat beim ersten
-Versuch angenommen (kein Nachsenden, Erfolgsansicht). **Bitte in der
-Anrufliste löschen.**
+**Testeinträge (11.12.2026)** – beide über die echte Seite abgeschickt,
+Name „Test“ / „Karriereseite – bitte löschen“, E-Mail `test@example.com`.
+**Bitte im Kompass löschen.**
+
+- Betriebsschlosser: Telefon `0151 00000000`, ca. 08:19 Uhr, an `ek_w11N…`
+- Industrielackierer / Pulverbeschichter: Telefon `0151 00000001`, ca.
+  11:51 Uhr, an `ek_WsJU…`
+
+Beide Male genau ein Request, vom Kompass angenommen (Erfolgsansicht, kein
+Nachsenden). Vorname, Nachname, Telefon und E-Mail gingen je genau einmal
+in ihrem eigenen Feld raus, kein `name`/`fullname`.
 
 ## Bildmaterial
 
@@ -204,16 +304,21 @@ Anrufliste löschen.**
 
 ## Noch zu prüfen
 
-- **Mindestens 3 Jahre Berufserfahrung** ist laut Briefing ein *Vorschlag
-  zur abschließenden Abstimmung*. Aktuell K.-o.; soll es lockerer werden,
-  bei Frage 1 Option B `data-ok="1"` ergänzen.
-- **Führerschein Klasse B** ist im Briefing „noch zu bestätigen“ und wird
-  deshalb **nicht** abgefragt. Nach Bestätigung kann er als sechste Frage
-  dazukommen (dann Frage 5 und 6 prüfen – max. 5 Fragen sind Vorgabe;
-  ggf. die optionale Frage 5 dafür tauschen).
-- **Suchradius, Gehaltsrahmen, Eintrittstermin, Arbeitszeitmodell** sind
-  laut Briefing noch offen – daher keine Anfahrts- oder Gehaltsfrage und
-  keine Angaben dazu auf der Seite.
+- **Mindest-Berufserfahrung** (3 Jahre Betriebsschlosser, 2 Jahre
+  Industrielackierer) ist laut Briefing jeweils ein *Vorschlag zur
+  abschließenden Abstimmung*. Aktuell K.-o.; soll es lockerer werden, bei
+  Frage 1 der Stelle Option B `data-ok="1"` ergänzen.
+- **Benefits je Stelle:** Weihnachts-/Urlaubsgeld und betriebliche
+  Altersvorsorge stehen nur in der Anzeige Betriebsschlosser, die Kantine nur
+  in der Anzeige Industrielackierer. Gelten sie für beide Stellen, können sie
+  in den gemeinsamen Benefit-Bereich wandern. Die „Gleitzeit mit
+  Kernarbeitszeit“ aus der Lackierer-Anzeige ist bewusst weggelassen, weil
+  das Briefing Früh- und Spätschicht vorgibt.
+- **Führerschein Klasse B** ist in beiden Briefings „noch zu bestätigen“ und
+  wird deshalb **nicht** abgefragt.
+- **Suchradius, Gehaltsrahmen, Eintrittstermin** sind laut Briefing noch
+  offen – daher keine Anfahrts- oder Gehaltsfrage und keine Angaben dazu auf
+  der Seite.
 - **Analytics:** Das Snippet am Seitenende (`analytics.laendle-digital.com`,
   `data-website-id="cb_kollinger_metallbau"`) folgt der Referenzseite – die
   ID muss im Analytics angelegt sein.
