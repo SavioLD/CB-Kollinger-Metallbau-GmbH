@@ -21,6 +21,7 @@ Bewerbungsformular → FAQ → Footer, dazu der Sticky-CTA auf dem Handy.
 - `bilder/kollinger-logo.png` – Original-Logo, unverändert von kollinger.de übernommen
 - `bilder/` – hier das Bildmaterial ablegen (siehe `bilder/HIER-BILDER-ABLEGEN.txt`)
 - `favicon.ico` – Favicon von kollinger.de
+- `creatives/` – Meta-Ads-Creatives, Facebook-Profil- und Titelbild (siehe unten)
 - `.nojekyll` – GitHub Pages liefert die Dateien 1:1 aus
 
 ## Live
@@ -315,6 +316,53 @@ in ihrem eigenen Feld raus, kein `name`/`fullname`.
 - `bilder/hero.jpg` – wird **automatisch** als Hero-Foto geladen, sobald die
   Datei im Repo liegt. Bis dahin zeigt der Hero den CI-Verlauf mit
   technischem Raster.
+
+## Meta-Creatives
+
+Stil angelehnt an den Fachkräftekompass: dunkles Navy, zweifarbige Headline
+(weiß + helles CI-Blau), Pill-Badge mit Punkt, Foto-Karte mit schwebenden
+Chips, Häkchen-Reihe, CTA-Button. In der CB-Kollinger-CI: Navy `#002b53`,
+Akzent `#219bd8`, Blau-Grau-Verlauf, Schrift Source Sans 3 (wie die Seite).
+Fotos von kollinger.de, Logo im Original auf weißer Plakette.
+
+Je Stelle **3 Varianten × 4 Formate** (PNG, exakte Pixelmaße):
+
+| Format | Datei-Endung | Maße |
+|---|---|---|
+| Meta Feed 4:5 | `-feed-4x5-1080x1350.png` | 1080 × 1350 |
+| Story / Reels 9:16 | `-story-9x16-1080x1920.png` | 1080 × 1920 (oben 260 px, unten 280 px frei für die Meta-Oberfläche) |
+| Post 1:1 | `-post-1x1-1080x1080.png` | 1080 × 1080 |
+| Querformat 1,91:1 | `-quer-1.91x1-1200x628.png` | 1200 × 628 |
+
+| Variante | Betriebsschlosser | Industrielackierer / Pulverbeschichter |
+|---|---|---|
+| v1 | „Deine Werkstatt. Dein Plan.“ – Selbstständigkeit, eigene Werkstatt | „Pulverbeschichten. Ohne Nachtschicht.“ – feste Früh-/Spätschicht |
+| v2 | „Rufbereitschaft am Wochenende? Gibt’s bei uns nicht.“ – Freizeit | „Kein Einzelkämpfer-Job. Ein echtes Team.“ – Team an der Anlage |
+| v3 | „Seit 54 Jahren verlässlich. Arbeit ist immer da.“ – Sicherheit | „Frühstück im Werk. Sicherheit inklusive.“ – Benefits + Sicherheit |
+
+Benefits je Stelle nur aus der jeweiligen Anzeige bzw. dem Onboarding:
+Weihnachts-/Urlaubsgeld und Altersvorsorge nur beim Betriebsschlosser.
+
+Facebook:
+
+- `creatives/facebook/facebook-profilbild-1080x1080.png` – Logo zentriert
+  auf weißer Kreisfläche, mit Rand, für den runden Zuschnitt
+- `creatives/facebook/facebook-titelbild-1640x856.png` – Inhalt komplett in
+  der Safe-Zone 1092 × 616 (mittig), unten rechts frei
+
+Übersichten: `creatives/uebersicht-betriebsschlosser.jpg`,
+`creatives/uebersicht-industrielackierer.jpg`.
+
+**Logo:** Original-Vektorlogo aus der offiziellen Stellenanzeige (PDF),
+hochaufgelöst gerendert (2377 × 1191 px), nicht nachgebaut, nicht eingefärbt,
+Seitenverhältnis unverändert. Das Web-Logo (378 × 189 px) wäre für 1080 px zu
+klein. Durch die CMYK-Umrechnung im PDF wirken die Logofarben minimal anders
+als das Web-Logo.
+
+**Neu rendern:** `creatives/_vorlage/` enthält Vorlage, Fotos, Logo und
+Schrift. `node gen.js` (Creatives) bzw. `node brand.js` (Facebook) mit
+Playwright; Texte stehen in `gen.js`. Die Ausgabe landet in
+`_vorlage/out/` und muss danach wie oben benannt einsortiert werden.
 
 ## Noch zu prüfen
 
