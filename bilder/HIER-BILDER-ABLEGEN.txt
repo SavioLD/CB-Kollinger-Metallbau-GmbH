@@ -1,0 +1,19 @@
+Bildmaterial für CB Kollinger Metallbau – hier in den Ordner bilder/ hochladen.
+
+Bereits vorhanden:
+- kollinger-logo.png   Original-Logo von kollinger.de (unverändert).
+                       Liegt das Logo als SVG oder in höherer Auflösung vor,
+                       gern zusätzlich ablegen (z. B. kollinger-logo.svg) –
+                       für Facebook-Profilbild und Titelbild wird die beste
+                       verfügbare Version genommen.
+
+Karriereseite:
+- hero.jpg             Wird automatisch als Hero-Foto geladen, sobald die
+                       Datei hier liegt. Querformat, mind. 2400 x 1350 px.
+                       Motiv idealerweise rechts, links liegt der Text.
+
+Creatives (Meta Ads) + Facebook:
+- Alle weiteren Fotos einfach hier ablegen (JPG/PNG, Originalauflösung).
+  Für die Creatives wird ausschließlich dieses Material verwendet.
+  Ideal: Werk/Maschinenpark, Instandhaltung an Maschinen oder Anlagen,
+  Werkstatt, Team, Gebäude/Haustechnik.
