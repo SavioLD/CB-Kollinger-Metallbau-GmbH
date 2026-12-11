@@ -77,12 +77,26 @@ Farben und Schriften stecken **ausschließlich** im `:root`-Block oben in
   08.12.2026 und offizielle Stellenanzeige auf kollinger.de (Benefits:
   unbefristet, 30 Tage Urlaub, JobRad, Kantine mit wechselnden Gerichten
   inkl. Frühstücksangebot, flache Hierarchien, hohe Eigenverantwortung).
+- **Onboarding-Gespräch mit dem Kunden (11.12.2026):**
+  - Betriebsschlosser: Einzelperson mit eigener Werkstatt, plant alles
+    selbstständig ein, kein fester Tagesablauf, Austausch mit
+    Abteilungsleitern, Einkauf und Servicetechnikern, normale Arbeitszeiten,
+    keine Rufbereitschaft, kein Wochenenddienst.
+  - Industrielackierer: Zweischichtbetrieb mit festen Arbeitszeiten,
+    verkettete Anlage, rund 7 Mitarbeitende am Band, das Band gibt das Tempo
+    vor.
+  - Firma: seit 54 Jahren, nur einmal Kurzarbeit (Corona), immer Arbeit,
+    ehrliche und direkte Kommunikation, steht zu den Mitarbeitenden,
+    „klein, aber fein“.
+  Umgesetzt als „Dein Alltag“-Box in jeder Stellenkarte, im Trust-Band,
+  im Benefit-Bereich, in den FAQ und in den Hero-Texten der Deeplinks.
 - Firmendaten, Adresse, Telefon, `personal@kollinger.de`, Impressum,
   Datenschutz: kollinger.de
 
 Im Benefit-Bereich stehen nur Punkte, die für **beide** Stellen belegt sind
 bzw. für den ganzen Standort gelten (unbefristet, 30 Tage Urlaub, JobRad,
-Kantine, Eigenverantwortung, moderne Technik). Weihnachts-/Urlaubsgeld und
+Kantine) bzw. aus dem Onboarding stammen (krisenfest, ehrlich und direkt,
+klein, aber fein). Weihnachts-/Urlaubsgeld und
 Altersvorsorge stehen nur in der Anzeige für Betriebsschlosser und deshalb
 nur als Tags in dieser Stellenkarte (siehe „Noch zu prüfen“).
 
@@ -312,8 +326,8 @@ in ihrem eigenen Feld raus, kein `name`/`fullname`.
   Altersvorsorge stehen nur in der Anzeige Betriebsschlosser, die Kantine nur
   in der Anzeige Industrielackierer. Gelten sie für beide Stellen, können sie
   in den gemeinsamen Benefit-Bereich wandern. Die „Gleitzeit mit
-  Kernarbeitszeit“ aus der Lackierer-Anzeige ist bewusst weggelassen, weil
-  das Briefing Früh- und Spätschicht vorgibt.
+  Kernarbeitszeit“ aus der Lackierer-Anzeige ist weggelassen – laut
+  Briefing und Onboarding gilt Zweischichtbetrieb mit festen Arbeitszeiten.
 - **Führerschein Klasse B** ist in beiden Briefings „noch zu bestätigen“ und
   wird deshalb **nicht** abgefragt.
 - **Suchradius, Gehaltsrahmen, Eintrittstermin** sind laut Briefing noch

@@ -41,7 +41,7 @@
       "jobLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "streetAddress": "Memminger Straße 17", "addressLocality": "Hawangen", "postalCode": "87749", "addressRegion": "BY", "addressCountry": "DE" } },
       "qualifications": "Abgeschlossene technische Berufsausbildung (z. B. Betriebsschlosser, Industriemechaniker, Mechatroniker) und mindestens 3 Jahre Berufserfahrung. Erfahrung in Wartung, Instandhaltung und selbstständiger Fehlerdiagnose. Bereitschaft zur Betreuung von Gebäuden und Haustechnik. Deutschkenntnisse mindestens C1.",
       "jobBenefits": "Attraktive Vergütung, Weihnachts- und Urlaubsgeld, unbefristeter Arbeitsvertrag, 30 Tage Urlaub, JobRad, betriebliche Altersvorsorge",
-      "workHours": "39,5 Stunden pro Woche",
+      "workHours": "39,5 Stunden pro Woche, normale Arbeitszeiten, keine Rufbereitschaft, kein Wochenenddienst",
       "directApply": true
     },
     {
@@ -55,7 +55,7 @@
       "jobLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "streetAddress": "Memminger Straße 17", "addressLocality": "Hawangen", "postalCode": "87749", "addressRegion": "BY", "addressCountry": "DE" } },
       "qualifications": "Abgeschlossene Ausbildung als Industrielackierer, Maler und Lackierer, Fahrzeuglackierer, Verfahrensmechaniker für Beschichtungstechnik oder vergleichbar und mindestens 2 Jahre Berufserfahrung. Erfahrung in der Beschichtung von Metallbauteilen und selbstständiger Qualitätskontrolle. Dauerhafte Bereitschaft zu Früh- und Spätschicht. Deutschkenntnisse mindestens B2.",
       "jobBenefits": "Unbefristeter Arbeitsvertrag, 30 Tage Urlaub, JobRad, Kantine mit wechselnden Gerichten inklusive Frühstücksangebot, flache Hierarchien",
-      "workHours": "39,5 Stunden pro Woche, Früh- und Spätschicht",
+      "workHours": "39,5 Stunden pro Woche, Zweischichtbetrieb mit festen Arbeitszeiten (Früh- und Spätschicht)",
       "directApply": true
     }
   ]
@@ -189,6 +189,10 @@ section[id],.form-card{scroll-margin-top:80px}
 .job__sub{font-size:15px;font-weight:700;color:var(--steel)}
 .job__meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
 .tag{font-size:12px;font-weight:800;color:var(--brand-700);background:var(--brand-soft);border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+.job__day{display:flex;gap:14px;align-items:flex-start;background:var(--bg-soft);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 18px;margin:-4px 0 26px}
+.job__day svg{flex:0 0 22px;width:22px;height:22px;stroke:var(--brand-700);margin-top:2px}
+.job__day p{font-size:15.5px;font-weight:500;color:var(--ink-soft);line-height:1.55}
+.job__day b{color:var(--brand-900);font-weight:800}
 .job__cols{display:grid;grid-template-columns:1fr 1fr;gap:10px 48px}
 .job h4{font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--steel);margin-bottom:10px}
 .job ul{list-style:none;display:grid;gap:10px;margin-bottom:24px;font-size:15.5px;color:var(--ink-soft);font-weight:500;line-height:1.5}
@@ -347,6 +351,8 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
   .job{padding:26px 20px}
   .job__head{gap:14px;padding-bottom:18px;margin-bottom:20px}
   .job__icon{flex-basis:48px;width:48px;height:48px}
+  .job__day{padding:14px 14px;gap:11px;margin-bottom:20px}
+  .job__day p{font-size:15px}
   .job h3{font-size:22px}
   .job ul{font-size:15px}
   .job__foot .btn{width:100%}
@@ -446,7 +452,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
   <div class="shell">
     <div class="trust__grid">
       <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg><div><b>Teil der CB group</b><span>Wachsend &amp; krisenfest</span></div></div>
-      <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Seit über 50 Jahren</b><span>Zuhause in Hawangen</span></div></div>
+      <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Seit 54 Jahren</b><span>Zuhause in Hawangen</span></div></div>
       <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg><div><b>Unbefristet</b><span>Vollzeit · 39,5 Std./Woche</span></div></div>
       <div class="trust__item"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><div><b>30 Tage Urlaub</b><span>+ JobRad &amp; Kantine</span></div></div>
     </div>
@@ -471,6 +477,8 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
           </div>
         </div>
 
+        <div class="job__day"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>Dein Alltag:</b> Du verantwortest die Instandhaltung eigenständig – mit deiner eigenen Werkstatt. Einen festen Tagesablauf gibt es nicht: Du planst selbst ein, was ansteht, ob Störung, Vorbereitung oder vorbeugende Instandhaltung. Normale Arbeitszeiten, keine Rufbereitschaft, kein Wochenenddienst.</p></div>
+
         <div class="job__cols">
           <div>
             <h4>Deine Aufgaben</h4>
@@ -478,8 +486,8 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
               <li>Du betreust unsere Maschinen und Produktionsanlagen – von der Fehlerdiagnose über die Ursachenanalyse bis zur Störungsbeseitigung und Reparatur.</li>
               <li>Du planst Wartungen, Inspektionen und vorbeugende Instandhaltung und führst sie durch – und unterstützt bei Installationen, Umrüstungen und Optimierungen.</li>
               <li>Du kümmerst dich um Gebäude, Haustechnik und Versorgungseinrichtungen, erledigst kleinere Reparaturen und erkennst technische Mängel früh.</li>
-              <li>Du koordinierst externe Dienstleister, Servicetechniker und wiederkehrende Prüfungen – und kontrollierst die Arbeiten.</li>
-              <li>Du ermittelst den Bedarf an Ersatzteilen und Dienstleistungen, stimmst ihn mit dem Einkauf ab, behältst Wartungs- und Prüftermine im Blick und dokumentierst alles in der Instandhaltungssoftware.</li>
+              <li>Du koordinierst externe Dienstleister und Servicetechniker: Du beschreibst ihnen, welcher Fehler vorliegt und welche Ersatzteile gebraucht werden, und kontrollierst die Arbeiten – auch bei wiederkehrenden Prüfungen.</li>
+              <li>Du recherchierst Ersatzteile und Dienstleistungen, stimmst dich eng mit dem Einkauf ab, behältst Wartungs- und Prüftermine im Blick und dokumentierst alles in der Instandhaltungssoftware.</li>
             </ul>
           </div>
           <div>
@@ -498,7 +506,8 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
             <h4>Das zeichnet dich aus</h4>
             <ul>
               <li>Du organisierst dich selbst, setzt Prioritäten und packst Dinge an, bevor sie zum Problem werden.</li>
-              <li>Du bist zuverlässig, sicherheitsbewusst und sprichst klar mit Fertigungsleitung und Abteilungsleitern.</li>
+              <li>Du kommst gut damit klar, oft allein zu arbeiten – und hast trotzdem Lust auf Menschen: Mit Abteilungsleitern, Einkauf und Servicetechnikern sprichst du offen und klar.</li>
+              <li>Du bist zuverlässig, sicherheitsbewusst und machst vieles selbst, statt auf andere zu warten.</li>
             </ul>
           </div>
         </div>
@@ -520,6 +529,8 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
             <div class="job__meta"><span class="tag">Vollzeit</span><span class="tag">Unbefristet</span><span class="tag">39,5 Std./Woche</span><span class="tag">Früh- &amp; Spätschicht</span><span class="tag">30 Tage Urlaub</span><span class="tag">Hawangen</span></div>
           </div>
         </div>
+
+        <div class="job__day"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>Dein Alltag:</b> Du arbeitest an unserer verketteten Beschichtungsanlage – im Team mit rund 7 Kolleginnen und Kollegen am Band. Das Band gibt das Tempo vor. Zweischichtbetrieb mit festen Arbeitszeiten in Früh- und Spätschicht.</p></div>
 
         <div class="job__cols">
           <div>
@@ -547,8 +558,8 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
             </ul>
             <h4>Das zeichnet dich aus</h4>
             <ul>
-              <li>Du arbeitest sorgfältig, genau und qualitätsbewusst – und bleibst zuverlässig, auch wenn es mal schnell gehen muss.</li>
-              <li>Du bist teamfähig, flexibel und sicherheitsbewusst und packst gern mit an – die Arbeit an Förderband und Kabine ist körperlich.</li>
+              <li>Du arbeitest sorgfältig, genau und qualitätsbewusst – und behältst auch im Takt der Anlage den Überblick.</li>
+              <li>Du arbeitest gern im Team, bist zuverlässig, flexibel und sicherheitsbewusst und packst gern mit an – die Arbeit an Band und Kabine ist körperlich.</li>
             </ul>
           </div>
         </div>
@@ -568,15 +579,15 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
 <section id="benefits">
   <div class="shell">
     <span class="kicker">Warum CB Kollinger</span>
-    <h2 class="sec-title">Ein Metallbau-Spezialist, der in seine Technik investiert.</h2>
-    <p class="sec-lead">Als Teil der CB group zählt CB Kollinger zu den führenden Spezialisten im Metallbau – mit rund 150 Mitarbeitenden, flachen Hierarchien und einem außergewöhnlich breiten Maschinenpark auf 37.000&nbsp;m² in Hawangen.</p>
+    <h2 class="sec-title">Ehrlich, direkt – und seit 54 Jahren verlässlich.</h2>
+    <p class="sec-lead">Als Teil der CB group zählt CB Kollinger zu den führenden Spezialisten im Metallbau – seit 54 Jahren in Hawangen. Und trotzdem gilt bei uns: klein, aber fein. Man kennt sich, spricht Dinge direkt an und steht füreinander ein.</p>
     <div class="benefit-grid">
-      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg></div><b>Unbefristet &amp; sicher</b><p>Ein sicherer Arbeitsplatz in einem wachsenden Unternehmen der CB group.</p></div>
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg></div><b>Unbefristet &amp; krisenfest</b><p>In 54 Jahren gab es nur einmal Kurzarbeit – während Corona. Arbeit ist bei uns immer da.</p></div>
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg></div><b>Ehrlich &amp; direkt</b><p>Offene Kommunikation und klare Worte: Wir sprechen Dinge direkt an und stehen zu unseren Mitarbeitenden.</p></div>
+      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><b>Klein, aber fein</b><p>Flache Hierarchien, kurze Wege und viel Eigenverantwortung – mit moderner Technik vom Schweißroboter bis zur Beschichtungsanlage.</p></div>
       <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></div><b>30 Tage Urlaub</b><p>Bei einer 39,5-Stunden-Woche in Vollzeit – genug Zeit zum Durchatmen.</p></div>
       <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg></div><b>JobRad</b><p>Dein Dienstrad über uns – auch für die private Nutzung.</p></div>
       <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg></div><b>Kantine mit Frühstück</b><p>Wechselnde Gerichte und ein Frühstücksangebot direkt im Werk.</p></div>
-      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><b>Viel Eigenverantwortung</b><p>Abwechslungsreiche Aufgaben in einem kollegialen Team mit flachen Hierarchien.</p></div>
-      <div class="benefit reveal"><div class="benefit__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div><b>Moderne Technik, kurze Wege</b><p>Schweiß- und Abkantroboter, Laser, Biegezentrum und Beschichtungsanlage auf aktuellem Stand – mit kurzen Entscheidungswegen.</p></div>
     </div>
   </div>
 </section>
@@ -821,8 +832,8 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
       <details><summary>Welche Voraussetzungen muss ich mitbringen?</summary><div class="faq__a"><b>Betriebsschlosser:</b> eine abgeschlossene technische Berufsausbildung mit mindestens 3 Jahren Berufserfahrung, Erfahrung in Wartung und Instandhaltung inklusive selbstständiger Fehlersuche, die Bereitschaft, auch Gebäude und Haustechnik zu betreuen, und Deutsch mindestens auf C1-Niveau.<br /><b>Industrielackierer / Pulverbeschichter:</b> eine abgeschlossene Ausbildung als Lackierer oder in der Beschichtungstechnik mit mindestens 2 Jahren Berufserfahrung, Erfahrung im Beschichten von Metallbauteilen inklusive eigener Qualitätsprüfung, die dauerhafte Bereitschaft zu Früh- und Spätschicht und Deutsch mindestens auf B2-Niveau.</div></details>
       <details><summary>Ich bin Industriemechaniker oder Mechatroniker – passt das?</summary><div class="faq__a">Ja, für die Stelle als Betriebsschlosser. Neben Betriebsschlossern passen auch Industriemechaniker, Mechatroniker, Maschinenbau- und Feinwerkmechaniker, Land- und Baumaschinenmechatroniker, Metallbauer mit Instandhaltungserfahrung und Servicetechniker aus dem Maschinen- und Anlagenbau.</div></details>
       <details><summary>Ich habe als Maler und Lackierer oder Fahrzeuglackierer gearbeitet – passt das?</summary><div class="faq__a">Ja, bewirb dich gern als Industrielackierer / Pulverbeschichter. Kommst du aus dem Handwerk oder von der Fahrzeuglackierung, schauen wir im Gespräch gemeinsam, wie gut sich deine Erfahrung auf die industrielle Beschichtung von Metallbauteilen übertragen lässt.</div></details>
-      <details><summary>Wie sind die Arbeitszeiten?</summary><div class="faq__a">Beide Stellen sind Vollzeit mit 39,5 Stunden pro Woche. Als Industrielackierer / Pulverbeschichter arbeitest du im Zweischichtbetrieb, also in Früh- und Spätschicht.</div></details>
-      <details><summary>Sind die Stellen befristet?</summary><div class="faq__a">Nein. Beide Stellen sind unbefristete Festanstellungen in Vollzeit (39,5 Stunden pro Woche, 30 Tage Urlaub) am Standort Hawangen – nahe der A96, Abfahrt Memmingen-Ost.</div></details>
+      <details><summary>Wie sind die Arbeitszeiten?</summary><div class="faq__a">Beide Stellen sind Vollzeit mit 39,5 Stunden pro Woche. <b>Betriebsschlosser:</b> normale Arbeitszeiten, keine Rufbereitschaft, kein Wochenenddienst. <b>Industrielackierer / Pulverbeschichter:</b> Zweischichtbetrieb mit festen Arbeitszeiten in Früh- und Spätschicht.</div></details>
+      <details><summary>Sind die Stellen befristet?</summary><div class="faq__a">Nein. Beide Stellen sind unbefristete Festanstellungen in Vollzeit (39,5 Stunden pro Woche, 30 Tage Urlaub) am Standort Hawangen – nahe der A96, Abfahrt Memmingen-Ost. Und sicher: In 54 Jahren gab es bei uns nur einmal Kurzarbeit, während Corona.</div></details>
       <details><summary>Wie schnell bekomme ich eine Rückmeldung?</summary><div class="faq__a">Wir melden uns persönlich und schnell – in der Regel telefonisch für ein kurzes, unkompliziertes Erstgespräch.</div></details>
       <details><summary>Wer sieht meine Daten?</summary><div class="faq__a">Nur die für das Recruiting zuständigen Personen bei der CB Kollinger Metallbau GmbH. Deine Daten werden gemäß Art. 6 Abs. 1 lit. a DSGVO ausschließlich zur Bearbeitung deiner Bewerbung verwendet.</div></details>
     </div>
@@ -835,7 +846,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
     <div class="footer__grid">
       <div class="footer__col">
         <span class="footer__logo"><img src="bilder/kollinger-logo.png" width="100" height="50" alt="CB Kollinger Metallbau" loading="lazy" /></span>
-        <p>CB Kollinger Metallbau GmbH · Teil der CB group · Einer der führenden Spezialisten im Metallbau – seit über 50 Jahren in Hawangen.</p>
+        <p>CB Kollinger Metallbau GmbH · Teil der CB group · Einer der führenden Spezialisten im Metallbau – seit 54 Jahren in Hawangen.</p>
       </div>
       <div class="footer__col">
         <b>Kontakt</b>
@@ -893,7 +904,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
       title: "Betriebsschlosser (m/w/d)",
       webhook: "https://recruiting.laendle-digital.com/api/eingang/ek_w11NSmCO25hZ8tN6xYDAWunA61UtJK2F",
       heroTitle: ["Betriebsschlosser ", "(m/w/d)"],
-      hook: "Du hältst Maschinen, Anlagen und Gebäude am Laufen – mit viel Eigenverantwortung, unbefristet und mit 30\u00a0Tagen Urlaub.",
+      hook: "Du hältst Maschinen, Anlagen und Gebäude am Laufen – mit eigener Werkstatt, ohne Rufbereitschaft und Wochenenddienst, unbefristet und mit 30\u00a0Tagen Urlaub.",
       aliase: ["betriebsschlosser","schlosser","instandhaltung","instandhalter","bs"],
       questions: [
         { field:"ausbildung",                   label:"Ausbildung + 3 Jahre Erfahrung",     pflicht:true  },
@@ -907,7 +918,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d6e1eb}
       title: "Industrielackierer / Pulverbeschichter (m/w/d)",
       webhook: "https://recruiting.laendle-digital.com/api/eingang/ek_WsJUNo8f8tWHbELKoeYncCsq1v8kfGae",
       heroTitle: ["Industrie\u00adlackierer / Pulver\u00adbeschichter ", "(m/w/d)"],
-      hook: "Du sorgst für saubere Oberflächen an Metallbauteilen – an Automatik- und Handkabine, in Früh- und Spätschicht, unbefristet und mit 30\u00a0Tagen Urlaub.",
+      hook: "Du sorgst für saubere Oberflächen an Metallbauteilen – im Team an der Beschichtungsanlage, in Früh- und Spätschicht, unbefristet und mit 30\u00a0Tagen Urlaub.",
       aliase: ["industrielackierer","lackierer","pulverbeschichter","beschichter","lackiererei","il"],
       questions: [
         { field:"ausbildung",          label:"Ausbildung + 2 Jahre Erfahrung",        pflicht:true  },
